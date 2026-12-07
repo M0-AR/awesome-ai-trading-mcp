@@ -194,6 +194,7 @@ All official, hosted, and mostly paid beyond a free tier. Endpoints per [hive-in
 | Glassnode | `mcp.glassnode.com` | On-chain metrics (30 days free) |
 | Santiment | `api.santiment.net/mcp` | Social + on-chain metrics, OAuth |
 | LunarCrush | `lunarcrush.ai/mcp` | Social sentiment; free tier 100 req/day |
+| Signalview | `www.signalview.xyz/mcp` ([repo](https://github.com/subashmokshya/signalview-mcp)) | Signed long/short/flat calls for Hyperliquid perps with a public ledger of outcomes; read-only, free, no key |
 | Messari | `mcp.messari.io/mcp` | Research, unlocks, fundraising; sales-gated |
 | DefiLlama | Unconfirmed (one community list only) | TVL, yields |
 
