@@ -117,6 +117,7 @@ Official endpoints with a keyless tier:
 | Provider | Endpoint | Keyless scope |
 |---|---|---|
 | CoinGecko | `https://mcp.api.coingecko.com/mcp` ([docs](https://docs.coingecko.com/docs/mcp-server)) | Public crypto market data (beta) |
+| Bitpont | `https://www.bitpont.com/api/v1/mcp` ([docs](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)) | Find lending products by network and asset or look up swap pairs. Transaction submission requires a signature. |
 | Glassnode | `https://mcp.glassnode.com` ([list](https://github.com/hive-intel/awesome-crypto-mcp-servers)) | Last 30 days of on-chain metrics |
 | Gate | `api.gatemcp.ai/mcp` ([repo](https://github.com/gate/gate-mcp)) | Market data, `/mcp/info`, `/mcp/news` |
 | OKX | `okx-trade-mcp --modules market` ([repo](https://github.com/okx/agent-trade-kit)) | Market data |
